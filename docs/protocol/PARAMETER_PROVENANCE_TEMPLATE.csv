@@ -1,0 +1,10 @@
+parameter,model,value_or_range,role,source_type,primary_source,citation_location,evidence_status,assumption_or_derived,verification_notes
+q,Model A and B1,"0.60;0.80;0.95",AI reliability,,,,unverified,scenario grid,Verify operational definition and rationale
+C,Model A,"0.25;0.50;0.75",Human self-confidence,,,,unverified,scenario grid,Clarify construct-to-parameter mapping
+beta_q,Model A,2,AI reliability coefficient,,,,unverified,model coefficient,Do not call empirically calibrated without evidence
+beta_C,Model A,"-2;0;+2",Self-confidence coefficient,,,,unverified,scenario coefficient,Justify scenario values
+lambda,Model A and B1,0.35,Opinion update rate,,,,unverified,scenario setting,Verify source and implementation
+P0,Model B1,"0.25;0.50;0.75",Peer influence baseline,,,,unverified,scenario grid,Keep sensitivity separate
+alpha_A,Model B1,1.0,AI influence scale,,,,unverified,primary setting,Sensitivity values 0.50 and 1.25 separate
+alpha_P,Model B1,1.0,Peer influence scale,,,,unverified,primary setting,Sensitivity values 0.50 and 1.25 separate
+epsilon,Model A and B1,"0.05;0.10;0.15;0.20;0.25;0.30;0.50;1.00",Confidence threshold,,,,unverified,scenario grid,Verify exact implementation

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using this research repository."
+title: "AI Influence in Group Decision-Making: The Roles of AI Reliability, Human Self-Confidence, and AI Reliance"
+type: software
+version: 0.1.0
+date-released: "2026-12-13"
+authors:
+  - family-names: "REPLACE"
+    given-names: "AUTHOR"
